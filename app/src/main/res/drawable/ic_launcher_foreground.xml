@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Inner glowing ambient aura background -->
+    <path
+        android:fillColor="#155E59"
+        android:pathData="M 54 18 A 36 36 0 1 1 54 90 A 36 36 0 1 1 54 18 Z" />
+
+    <!-- stylized lotus flower background circle -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M 54 24 A 30 30 0 1 1 54 84 A 30 30 0 1 1 54 24 Z" />
+
+    <!-- Top Petal -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 54 24 C 44 24 38 42 54 12 C 70 42 64 24 54 24 Z" />
+
+    <!-- Bottom Petal -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 54 84 C 44 84 38 66 54 96 C 70 66 64 84 54 84 Z" />
+
+    <!-- Left Petal -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 24 54 C 24 44 42 38 12 54 C 42 70 24 64 24 54 Z" />
+
+    <!-- Right Petal -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 84 54 C 84 44 66 38 96 54 C 66 70 84 64 84 54 Z" />
+
+    <!-- Core Center Wellness Clock / Compass Ring -->
+    <path
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M 54 36 A 18 18 0 1 1 54 72 A 18 18 0 1 1 54 36 Z" />
+
+    <!-- Clock hands (Time and focus grounding hands) -->
+    <path
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M 54 44 L 54 54 L 64 54" />
+
+    <!-- Tiny centered glowing point of control -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M 54 51 A 3 3 0 1 1 54 57 A 3 3 0 1 1 54 51 Z" />
+
+</vector>

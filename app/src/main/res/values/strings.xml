@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aura Wellness</string>
+    <string name="accessibility_service_description">Aura uses accessibility services to parse continuous scrolling velocity across specific apps to safely trigger personalized mindfulness resets.</string>
+</resources>

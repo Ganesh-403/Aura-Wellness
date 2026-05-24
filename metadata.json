@@ -1,0 +1,6 @@
+{
+  "name": "Aura Wellness",
+  "description": "A premium, production-ready AI digital wellbeing platform that detects doomscrolling and provides personalized interventions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
